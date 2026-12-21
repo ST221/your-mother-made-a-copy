@@ -1,9 +1,9 @@
 """Writes one text a dad sends back to his kid to entry.txt.
 
-The kid has just graduated. Dad reports that mom cried and that he only
-had something in his eye, the line every dad uses to deny tearing up.
-Then the excuse turns literal: it was a wasp, and the last words say
-where he is texting from. Nothing before them gives the ending away.
+The kid's tuition bill has come in. Dad tells the kid not to worry
+about it, which is what every dad says, then insists it cost him
+nothing: he and mom were done with the boat anyway. The guilt trip
+lands in the last word, and nothing before it gives the ending away.
 """
 
 import os
@@ -12,8 +12,8 @@ from pathlib import Path
 MAX_CHARS = 160
 
 LINE = (
-    "Proud of you, kiddo. Your mother cried at the ceremony. "
-    "I had something in my eye. It was a wasp. Still in the ER."
+    "Got your tuition bill. Don't worry about it. "
+    "Your mother and I were done with the boat anyway."
 )
 
 
