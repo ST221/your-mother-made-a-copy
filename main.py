@@ -1,9 +1,9 @@
 """Writes one text a dad sends back to his kid to entry.txt.
 
-The kid has just moved into a first apartment. Dad answers with the
-three chores every dad lists, and the third sounds like ordinary safety
-advice until the last four words say why: change the locks, because
-mom made a copy. Nothing before those words gives the reason away.
+The kid has just graduated. Dad reports that mom cried and that he only
+had something in his eye, the line every dad uses to deny tearing up.
+Then the excuse turns literal: it was a wasp, and the last words say
+where he is texting from. Nothing before them gives the ending away.
 """
 
 import os
@@ -12,8 +12,8 @@ from pathlib import Path
 MAX_CHARS = 160
 
 LINE = (
-    "Proud of you, kiddo. Test the smoke alarm, check the water heater, "
-    "and change the locks. Your mother made a copy."
+    "Proud of you, kiddo. Your mother cried at the ceremony. "
+    "I had something in my eye. It was a wasp. Still in the ER."
 )
 
 
